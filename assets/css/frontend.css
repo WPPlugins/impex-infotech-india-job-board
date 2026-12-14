@@ -1,0 +1,255 @@
+/**
+ * Impex Infotech India Job Board - front-end styles.
+ *
+ * Loaded only on job pages and on pages that contain the [impexjb_jobs]
+ * shortcode. Every selector is scoped to an .impexjb- class.
+ */
+
+.impexjb-jobs,
+.impexjb-apply,
+.impexjb-job-summary {
+	--impexjb-primary: #1e3a8a;
+	--impexjb-accent: #2563eb;
+	--impexjb-border: #e5e7eb;
+	--impexjb-muted: #6b7280;
+	--impexjb-radius: 10px;
+}
+
+/* Filters */
+.impexjb-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0 0 20px;
+}
+
+.impexjb-filters input[type="search"] {
+	flex: 1 1 220px;
+	min-width: 0;
+}
+
+.impexjb-filters input,
+.impexjb-filters select {
+	padding: 8px 10px;
+	border: 1px solid var(--impexjb-border);
+	border-radius: 6px;
+	font: inherit;
+}
+
+/* Job list */
+.impexjb-job-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 16px;
+}
+
+.impexjb-job-card {
+	margin: 0;
+	padding: 20px;
+	border: 1px solid var(--impexjb-border);
+	border-radius: var(--impexjb-radius);
+	background: #fff;
+}
+
+.impexjb-job-title {
+	margin: 0 0 8px;
+	font-size: 1.25em;
+	line-height: 1.3;
+}
+
+.impexjb-job-title a {
+	color: var(--impexjb-primary);
+	text-decoration: none;
+}
+
+.impexjb-job-title a:hover,
+.impexjb-job-title a:focus {
+	text-decoration: underline;
+}
+
+.impexjb-badge {
+	display: inline-block;
+	margin-left: 8px;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: #f3f4f6;
+	color: #374151;
+	font-size: 0.6em;
+	font-weight: 600;
+	vertical-align: middle;
+}
+
+.impexjb-job-intro {
+	margin: 10px 0;
+}
+
+.impexjb-job-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	margin: 12px 0 0;
+	color: var(--impexjb-muted);
+	font-size: 0.9em;
+}
+
+/* Details */
+.impexjb-details {
+	list-style: none;
+	margin: 0 0 1em;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 18px;
+	font-size: 0.95em;
+}
+
+.impexjb-details li {
+	margin: 0;
+}
+
+.impexjb-detail-label {
+	color: var(--impexjb-muted);
+}
+
+.impexjb-detail-label::after {
+	content: ":";
+}
+
+.impexjb-detail-value {
+	font-weight: 600;
+}
+
+.impexjb-job-summary .impexjb-details {
+	padding: 14px 16px;
+	border: 1px solid var(--impexjb-border);
+	border-radius: var(--impexjb-radius);
+}
+
+/* Buttons */
+.impexjb-button {
+	display: inline-block;
+	padding: 10px 18px;
+	border: 0;
+	border-radius: 6px;
+	background: var(--impexjb-accent);
+	color: #fff;
+	font: inherit;
+	font-weight: 600;
+	line-height: 1.2;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.impexjb-button:hover,
+.impexjb-button:focus {
+	background: var(--impexjb-primary);
+	color: #fff;
+}
+
+.impexjb-button-small {
+	padding: 7px 14px;
+	font-size: 0.95em;
+}
+
+/* Pagination */
+.impexjb-pagination {
+	margin-top: 20px;
+}
+
+.impexjb-pagination .page-numbers {
+	display: inline-block;
+	margin-right: 4px;
+	padding: 6px 10px;
+	border: 1px solid var(--impexjb-border);
+	border-radius: 6px;
+	text-decoration: none;
+}
+
+.impexjb-pagination .page-numbers.current {
+	background: var(--impexjb-accent);
+	border-color: var(--impexjb-accent);
+	color: #fff;
+}
+
+/* Application form */
+.impexjb-apply {
+	margin-top: 2em;
+	padding: 24px;
+	border: 1px solid var(--impexjb-border);
+	border-radius: var(--impexjb-radius);
+	background: #fff;
+}
+
+.impexjb-apply-title {
+	margin-top: 0;
+}
+
+.impexjb-form .impexjb-field {
+	margin: 0 0 16px;
+}
+
+.impexjb-form label {
+	display: block;
+	margin-bottom: 4px;
+	font-weight: 600;
+}
+
+.impexjb-form input[type="text"],
+.impexjb-form input[type="email"],
+.impexjb-form input[type="tel"],
+.impexjb-form input[type="url"],
+.impexjb-form textarea {
+	box-sizing: border-box;
+	width: 100%;
+	padding: 10px 12px;
+	border: 1px solid var(--impexjb-border);
+	border-radius: 6px;
+	font: inherit;
+}
+
+.impexjb-form small {
+	display: block;
+	margin-top: 4px;
+	color: var(--impexjb-muted);
+}
+
+.impexjb-form .impexjb-consent label {
+	font-weight: 400;
+}
+
+.impexjb-required {
+	color: #dc2626;
+}
+
+.impexjb-hp {
+	position: absolute !important;
+	left: -9999px !important;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.impexjb-notice {
+	margin: 0 0 16px;
+	padding: 12px 14px;
+	border-radius: 6px;
+}
+
+.impexjb-notice-success {
+	background: #dcfce7;
+	color: #166534;
+}
+
+.impexjb-notice-error {
+	background: #fee2e2;
+	color: #991b1b;
+}
+
+.impexjb-closed,
+.impexjb-empty {
+	color: var(--impexjb-muted);
+}
